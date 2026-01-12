@@ -11,7 +11,7 @@ This project demonstrates how to proactively monitor and get alerts when sensiti
 The services that I used in this lab were:
 - Secrets Manager
 - S3
-- Amazon GuardDuty
+- CloudTrail
 - CloudWatch
 - Simple Notifiction Service (SNS)
 
